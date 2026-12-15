@@ -19,6 +19,7 @@ media folder ──▶ llama-server (EmbeddingGemma-2) ──▶ SQLite ──�
                      768-d vector per file                cosine search
 ```
 
+
 ## How to read it (start here)
 
 Read in this order:
